@@ -369,6 +369,34 @@ main {
     background: rgba(0, 0, 0, 0.6);
 }
 
+/* Category Badge on Cards */
+.card-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    z-index: 2;
+    backdrop-filter: blur(8px);
+}
+
+.card-badge.work-tag {
+    background: rgba(15, 118, 110, 0.88);
+    color: #5eead4;
+    border: 1px solid rgba(94, 234, 212, 0.45);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.card-badge.arch-tag {
+    background: rgba(88, 28, 135, 0.88);
+    color: #e9d5ff;
+    border: 1px solid rgba(216, 180, 254, 0.45);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
 .project-card:hover .project-overlay {
     opacity: 1;
 }

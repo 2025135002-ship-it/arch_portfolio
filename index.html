@@ -22,14 +22,14 @@
     <header class="header">
         <div class="logo">
             <span class="logo-bold">ARCHI</span><span class="logo-light">FOLIO</span>
-            <span class="badge">STUDIO 2026</span>
+            <span class="badge">신구대학교 건축학과</span>
         </div>
         <nav class="nav">
             <a href="curriculum.html" style="color: var(--accent); font-weight: 700;">📖 수업로드맵</a>
             <a href="#about">About us</a>
-            <a href="#projects">Projects</a>
+            <a href="#projects">건축 아카이브</a>
             <a href="#viewer-section">3D Massing</a>
-            <a href="#design-rationale">Design Rationale</a>
+            <a href="#design-rationale">기말 연구 분석</a>
             <a href="#contact" class="btn-nav">Contact</a>
         </nav>
     </header>
@@ -38,17 +38,17 @@
         <!-- Hero / About us Section -->
         <section class="hero" id="about">
             <div class="hero-content">
-                <p class="hero-tag">신구대학교 건축학과 | SHINGU UNIVERSITY ARCHITECTURE</p>
+                <p class="hero-tag">신구대학교 건축학과 | 2026 기말 연구 과제 아카이브</p>
                 <h1 class="hero-title">
-                    신구대학교 건축학과<br>
-                    <span>진기왕 (JIN GI WANG)</span>
+                    공간과 구조의 미학,<br>
+                    <span>명작 건축물 10선 & 거장 건축가 10인</span>
                 </h1>
                 <p class="hero-desc">
-                    빛과 공허(Void), 그리고 도시의 물리적 연속성을 탐구하는 <strong>신구대학교 건축학과 진기왕</strong>의 포트폴리오입니다.<br>
-                    단순한 형태적 미학을 넘어 사람과 커뮤니티가 호흡하는 장소성을 설계합니다.
+                    신구대학교 건축학과 <strong>진기왕</strong>이 탐구하고 분석한 현대 건축의 불멸의 유산입니다.<br>
+                    자연과 호흡하는 유기적 공간부터 디지털 파라메트릭 비정형 구조까지, 시대를 개척한 <strong>유명 건축물 10선</strong>과 <strong>위대한 거장 건축가 10인</strong>의 철학을 집대성한 나만의 건축 아카이브 공간입니다.
                 </p>
                 <div class="hero-actions">
-                    <a href="#projects" class="btn-primary">작품 둘러보기</a>
+                    <a href="#projects" class="btn-primary">아카이브 둘러보기</a>
                     <a href="#design-rationale" class="btn-secondary">
                         <span class="sparkle">✦</span> 관점별 30초 핵심 브리핑
                     </a>
@@ -56,16 +56,16 @@
             </div>
             <div class="hero-stats">
                 <div class="stat-card">
-                    <span class="stat-num">06</span>
-                    <span class="stat-label">Studio Projects</span>
+                    <span class="stat-num">10</span>
+                    <span class="stat-label">Iconic Works</span>
                 </div>
                 <div class="stat-card">
-                    <span class="stat-num">02</span>
-                    <span class="stat-label">Competition Awards</span>
+                    <span class="stat-num">10</span>
+                    <span class="stat-label">Master Architects</span>
                 </div>
                 <div class="stat-card">
                     <span class="stat-num">3D</span>
-                    <span class="stat-label">Parametric & BIM</span>
+                    <span class="stat-label">Massing & BIM</span>
                 </div>
             </div>
         </section>
@@ -74,72 +74,19 @@
         <section class="projects-section" id="projects">
             <div class="section-header">
                 <div>
-                    <h2 class="section-title">Selected Works</h2>
-                    <p class="section-sub">2023 - 2026 학부 설계 스튜디오 및 공모전 작품</p>
+                    <h2 class="section-title">Architectural Research Archive</h2>
+                    <p class="section-sub">시대를 바꾼 10대 명작 건축물 & 10인의 거장 건축가 심층 연구</p>
                 </div>
                 <div class="filter-group">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="cultural">Cultural</button>
-                    <button class="filter-btn" data-filter="residential">Residential</button>
-                    <button class="filter-btn" data-filter="urban">Urban & Public</button>
+                    <button class="filter-btn active" data-filter="all">전체 보기 (All 20)</button>
+                    <button class="filter-btn" data-filter="work">🏛️ 유명 건축물 10선 (Works)</button>
+                    <button class="filter-btn" data-filter="architect">👤 거장 건축가 10인 (Architects)</button>
                 </div>
             </div>
 
-            <!-- Project Cards Grid -->
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <article class="project-card" data-category="cultural" onclick="openProjectModal(1)">
-                    <div class="project-thumb">
-                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" alt="Void Museum" loading="lazy">
-                        <div class="project-overlay">
-                            <span>상세 다이어그램 & 해설 보기 ↗</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="project-cat">Cultural</span>
-                            <span class="project-year">2025.Fall / 4학년 2학기</span>
-                        </div>
-                        <h3 class="project-name">The Void Gallery : 비움의 미술관</h3>
-                        <p class="project-summary">도심 속 사괴석 담장과 빛의 우물을 이용한 중첩된 보이드 전시 공간 계획안</p>
-                    </div>
-                </article>
-
-                <!-- Project 2 -->
-                <article class="project-card" data-category="urban" onclick="openProjectModal(2)">
-                    <div class="project-thumb">
-                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="Urban Bridge Hub" loading="lazy">
-                        <div class="project-overlay">
-                            <span>상세 다이어그램 & 해설 보기 ↗</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="project-cat">Urban & Public</span>
-                            <span class="project-year">2025.Spring / 4학년 1학기</span>
-                        </div>
-                        <h3 class="project-name">Vertical Nexus : 수직 입체 보행로</h3>
-                        <p class="project-summary">단절된 철도 부지 상부를 입체 보행 데크와 복합 도서관으로 엮은 도시재생 마스터플랜</p>
-                    </div>
-                </article>
-
-                <!-- Project 3 -->
-                <article class="project-card" data-category="residential" onclick="openProjectModal(3)">
-                    <div class="project-thumb">
-                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Courtyard House" loading="lazy">
-                        <div class="project-overlay">
-                            <span>상세 다이어그램 & 해설 보기 ↗</span>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="project-cat">Residential</span>
-                            <span class="project-year">2024.Fall / 3학년 2학기</span>
-                        </div>
-                        <h3 class="project-name">Courtyard In-between : 사유의 중정 주택</h3>
-                        <p class="project-summary">전통 한옥의 마당 개념을 현대적 매스 분절과 스킵플로어로 재해석한 3세대 공유 주택</p>
-                    </div>
-                </article>
+            <!-- Project Cards Grid (Dynamic Rendered via script.js) -->
+            <div class="projects-grid" id="projects-grid">
+                <!-- script.js renderArchiveCards() 자동 렌더링 -->
             </div>
         </section>
 
@@ -271,9 +218,8 @@
                 <p class="f-mail">Email: 2025135002-ship-it@users.noreply.github.com</p>
             </div>
             <div class="f-links">
-                <a href="#">Instagram @arch_jinwoo</a>
-                <a href="#">GitHub Repository</a>
-                <a href="#">LinkedIn</a>
+                <a href="https://github.com/2025135002-ship-it" target="_blank">GitHub @2025135002-ship-it</a>
+                <a href="https://github.com/2025135002-ship-it/arch_portfolio" target="_blank">Portfolio Repository</a>
             </div>
         </div>
         <div class="f-copy">© 2026 Architectural Portfolio. Built with Vibe Coding (Antigravity IDE).</div>
